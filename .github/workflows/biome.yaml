@@ -30,7 +30,7 @@ jobs:
             **.json
             **.ts
       - name: "Set up Biome"
-        uses: "biomejs/setup-biome@v2.7.1"
+        uses: "biomejs/setup-biome@v2.8.0"
       - name: "Run formatter for all changed files"
         if: ${{ steps.biome-files.outputs.only_changed == 'true' }}
         run: "biome format ${{ steps.biome-files.outputs.all_changed_files }}"
