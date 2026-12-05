@@ -1,13 +1,13 @@
 {
 	"dependencies": {
-		"@astrojs/starlight": "0.43.1",
-		"astro": "7.4.13",
-		"sharp": "0.35.5"
+		"@astrojs/starlight": "0.43.2",
+		"astro": "7.4.14",
+		"sharp": "0.35.6"
 	},
 	"devDependencies": {
 		"@astrojs/check": "0.9.12",
 		"@biomejs/biome": "2.6.9",
-		"@commitlint/cli": "21.2.4",
+		"@commitlint/cli": "21.3.0",
 		"@commitlint/types": "21.2.3",
 		"husky": "9.1.7",
 		"lint-staged": "17.6.2",
@@ -15,9 +15,9 @@
 		"typescript": "7.0.2"
 	},
 	"engines": {
-		"node": "26.13.1"
+		"node": "26.14.0"
 	},
-	"packageManager": "pnpm@12.23.0",
+	"packageManager": "pnpm@12.26.0",
 	"private": true,
 	"scripts": {
 		"astro": "astro",
