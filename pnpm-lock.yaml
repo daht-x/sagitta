@@ -205,8 +205,8 @@ importers:
         specifier: 21.3.0
         version: 21.3.0(conventional-commits-parser@7.1.2)(typescript@7.0.2)
       '@commitlint/types':
-        specifier: 21.2.3
-        version: 21.2.3
+        specifier: 21.3.0
+        version: 21.3.0
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -639,10 +639,6 @@ packages:
 
   '@commitlint/top-level@21.2.0':
     resolution: {integrity: sha512-Y5gmQ+KxzqCrBFJfLvFEPvvwD3LDiNZoTT2yeFBm96M8qhmqSzQc5DvX3rheAaAMjyIvMXOCLS/mWfdpONsjyQ==}
-    engines: {node: '>=22.12.0'}
-
-  '@commitlint/types@21.2.3':
-    resolution: {integrity: sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ==}
     engines: {node: '>=22.12.0'}
 
   '@commitlint/types@21.3.0':
@@ -3185,11 +3181,6 @@ snapshots:
   '@commitlint/top-level@21.2.0':
     dependencies:
       escalade: 3.2.0
-
-  '@commitlint/types@21.2.3':
-    dependencies:
-      conventional-commits-parser: 7.1.2
-      picocolors: 1.1.1
 
   '@commitlint/types@21.3.0':
     dependencies:
