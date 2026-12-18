@@ -20,6 +20,6 @@
 		<GlobalPackageReference Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
 		<GlobalPackageReference Include="Roslynator.Analyzers" Version="5.0.1" />
 		<GlobalPackageReference Include="Roslynator.Refactorings" Version="5.0.1" />
-		<GlobalPackageReference Include="Roslynator.CodeFixes" Version="5.0.1" />
+		<GlobalPackageReference Include="Roslynator.CodeFixes" Version="5.1.0" />
 	</ItemGroup>
 </Project>
