@@ -12,7 +12,7 @@
 		"husky": "9.1.7",
 		"lint-staged": "17.6.3",
 		"markdownlint-cli2": "0.24.2",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"engines": {
 		"node": "26.14.0"
